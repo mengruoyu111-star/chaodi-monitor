@@ -2753,6 +2753,57 @@
         "tech": "safe"
       },
       "observedAt": "2026-12-02 00:46:29"
+    },
+    {
+      "ts": "2026-12-03 06:10:42",
+      "date": "2026-12-03",
+      "count": 4,
+      "total": 12,
+      "score": 33,
+      "level": "观察区",
+      "values": {
+        "vix1000": 33.85,
+        "margin": 2.187,
+        "imBasis": 49.89,
+        "bigBear": 1,
+        "volume": 0,
+        "sizeRatio": 0.8461,
+        "rateHike": 1,
+        "imPrice": 6231.8,
+        "kc50": 1397.74,
+        "sentiment": null,
+        "pcr": 2,
+        "tech": 0
+      },
+      "flags": {
+        "vix1000": false,
+        "margin": true,
+        "imBasis": false,
+        "bigBear": false,
+        "volume": false,
+        "sizeRatio": true,
+        "rateHike": true,
+        "imPrice": true,
+        "kc50": false,
+        "sentiment": false,
+        "pcr": false,
+        "tech": false
+      },
+      "status": {
+        "vix1000": "safe",
+        "margin": "triggered",
+        "imBasis": "safe",
+        "bigBear": "safe",
+        "volume": "safe",
+        "sizeRatio": "triggered",
+        "rateHike": "triggered",
+        "imPrice": "triggered",
+        "kc50": "safe",
+        "sentiment": "unknown",
+        "pcr": "safe",
+        "tech": "safe"
+      },
+      "observedAt": "2026-12-03 06:10:42"
     }
   ]
 }
