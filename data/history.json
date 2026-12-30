@@ -4181,6 +4181,57 @@
         "tech": "safe"
       },
       "observedAt": "2026-12-30 15:27:13"
+    },
+    {
+      "ts": "2026-12-30 23:25:57",
+      "date": "2026-12-30",
+      "count": 6,
+      "total": 12,
+      "score": 50,
+      "level": "底仓区",
+      "values": {
+        "vix1000": 33.2,
+        "margin": 2.1591,
+        "imBasis": 97.59,
+        "bigBear": 3,
+        "volume": 0,
+        "sizeRatio": 0.8556,
+        "rateHike": 1,
+        "imPrice": 5781.8,
+        "kc50": 1217.91,
+        "sentiment": null,
+        "pcr": 0,
+        "tech": 0
+      },
+      "flags": {
+        "vix1000": false,
+        "margin": true,
+        "imBasis": false,
+        "bigBear": true,
+        "volume": false,
+        "sizeRatio": true,
+        "rateHike": true,
+        "imPrice": true,
+        "kc50": true,
+        "sentiment": false,
+        "pcr": false,
+        "tech": false
+      },
+      "status": {
+        "vix1000": "safe",
+        "margin": "triggered",
+        "imBasis": "safe",
+        "bigBear": "triggered",
+        "volume": "safe",
+        "sizeRatio": "triggered",
+        "rateHike": "triggered",
+        "imPrice": "triggered",
+        "kc50": "triggered",
+        "sentiment": "unknown",
+        "pcr": "unknown",
+        "tech": "safe"
+      },
+      "observedAt": "2026-12-30 23:25:57"
     }
   ]
 }
